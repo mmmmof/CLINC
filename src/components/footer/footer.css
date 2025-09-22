@@ -1,0 +1,92 @@
+footer img.logoFooter{
+    margin: 15px 0px;
+}
+footer p{
+    font-size: 17px;
+
+}
+footer .contact{
+    display: flex;
+}
+footer .contact .font{
+    margin-right: 20px;
+    color: aliceblue;
+    background-color: var(--orang-color);
+    height: auto;
+    width: 50px;
+    border-bottom-left-radius: 25px;
+}
+footer .contact .font svg{
+    align-items: center;
+    width: 50px;
+    font-size: 20px;
+    margin-top: 15px;
+}
+footer .contact .phone h6{
+    color: var(--orang-color);
+    font-size: 14px;
+
+}
+footer .contact .phone h5{
+    color: var(--main-color);
+
+}
+footer h2{
+    color: var(--main-color);
+    margin: 15px 0px;
+    font-size: 28px;
+    
+}
+footer ul li a{
+    margin-top: 5px;
+    color: black;
+    font-size: 18px;
+}
+footer ul li a:hover{
+    color: var(--btn-color);
+}
+footer form{
+    margin: 20px 0px;
+}
+footer form input{
+    margin-bottom: 20px;
+    border-radius: 4px;
+    border: 1px solid var(--btn-color);
+    font: bolder;
+    font-size: 17px;
+    height: 50px;
+
+
+}
+footer form button{
+    background-color: var(--orang-color);
+    color: aliceblue;
+    width: 240px;
+    border: 1px solid white;
+    border-radius: 10px;
+    height: 50px;
+
+}
+footer .sochal{
+    display: flex;
+    justify-content: space-around ;
+}
+footer .sp{ 
+    border-top:1px solid black ;
+
+    margin:40px 0px;
+    width: 500px;
+margin:auto ;
+}
+
+footer .sp span{
+    background-color: var(--main-color);
+    color: white;
+
+
+margin: 20px 0px ;
+}
+
+
+
+

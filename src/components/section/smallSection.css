@@ -1,0 +1,66 @@
+.card
+{
+    
+    margin: 20px 0px !important;
+padding:0px 2px ;
+transition: 0.3s;
+}
+.card:hover{
+    border: none ;
+    padding:0px 0px;
+}
+.mainSection{
+    display: flex;
+    justify-content: space-between;
+
+}
+.minimg{
+    width: 30px;
+border-radius: 15px;
+}
+.himage{
+    display: flex;
+
+}
+.himage h6{
+    margin-left: 10px;
+    color: var(--orang-color);
+}
+.hfont{
+    display: flex;
+}
+.hfont h6{
+    margin-left: 10px;
+    color: var(--orang-color);
+}
+.paraghraf{
+    color: var(--main-color);
+    font-size: 25px;
+    font: bold;
+}
+.card button {
+    
+    background-color: white;
+    color: var(--btn-color);
+    border: 1px solid var(--btn-color);
+    width: 170px;
+    height: auto;
+    display: flex;
+    justify-content: space-between;
+    font-size: 15px;
+
+}
+.card button:hover{
+    background-color: var(--btn-color);
+
+}
+button span{
+    background-color: var(--btn-color);
+    color: aliceblue;
+    width: 50px;
+    height: auto;
+    font-size: 17px;
+    align-items: center;
+    justify-content: center;
+    margin-left: 5px;
+}

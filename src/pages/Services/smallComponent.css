@@ -1,0 +1,47 @@
+.main{
+    width: 300px !important;
+    height: 400px;
+    margin: 25px 0px !important;
+    border: 1px solid var(--main-color);
+    border-radius: 15px;
+}
+.line{
+    height: 150px;
+}
+.main img{
+    width: 120px;
+    margin: 25px ;
+    animation: nover 0.7s infinite alternate;
+}
+.main h2{
+    color: var(--main-color);
+    margin:10px ;
+
+}
+.main p{
+    font-size: 20px;
+}
+.main button{
+    font-size: 15px;
+    width:50% ;
+    margin: 30px;
+    color: var(--main-color);
+    background-color: white;
+    border-radius: 8px;
+    border: 1px solid var(--main-color);
+    
+}
+
+.main button:hover{
+    background-color: var(--main-color);
+    color: white;
+
+}
+@keyframes nover{
+    0%{
+        transform: translatex(-10px);
+    }
+    100%{
+        transform: translatex(0px);
+    }
+}

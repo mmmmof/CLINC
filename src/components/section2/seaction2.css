@@ -1,0 +1,109 @@
+form{
+    background-color: white;
+    height: auto;
+    margin: 20px 0px;
+    position: relative;
+    box-shadow:  5px 13px #e1e1f0;
+    border: 1px solid white;
+    border-radius: 14px;
+}
+.form-select {
+    border: 1px solid rgba(86, 90, 207, .3);
+    border-radius: 8px;
+    color: #000;
+    font-size: 16px;
+    font-weight: 500;
+    height: 60px;
+    margin: 15px 0px;
+}
+.form-control {
+    -webkit-appearance: none;
+    appearance: none;
+    background-clip: padding-box;
+    background-color: #fff;
+    background-color: var(--bs-body-bg);
+    border: 1px solid #e1e1f0;
+    border: var(--bs-border-width) solid var(--bs-border-color);
+    border-radius: .375rem;
+    border-radius: var(--bs-border-radius);
+    color: var(--bs-body-color);
+    display: block;
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 1.5;
+    padding: .375rem .75rem;
+    transition: border-color .15s ease-in-out, box-shadow .15s ease-in-out;
+    width: 100%;
+}
+.form-control {
+    background: #fff;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    color: #444;
+    font-size: 14px;
+    font-weight: 400;
+    padding: 15px 25px;
+    transition: all .3s ease-in-out;
+    margin: 15px 0px;
+}
+form button{
+    background-color: var(--orang-color) !important;
+    margin: 15px 0px;
+    position: sticky;
+    left: 15%;
+}
+.mobile{
+    position: relative !important;
+
+}
+.waman{
+    
+    position: absolute;
+    top: 36% ;
+    left: 53%;
+    height: 400px;
+    width: 200px; 
+    animation:mover 2s infinite alternate;
+}
+
+@keyframes mover{
+    0%{
+        transform: translatex(-10px);
+    }
+    100%{
+        transform: translatex(0px);
+    }
+}
+.steing{
+position: absolute;
+top: 70%;
+right: 35%;
+width: 60px;
+animation: moving 2s infinite alternate;
+}
+@keyframes moving{
+    0%{
+        transform: translatey(-10px);
+    }
+    100%{
+        transform: translatey(0px);
+    }
+}
+.location{
+    position: absolute;
+    top: 50%;
+    right: 75%;
+    width: 80px;
+    animation: moving 2s infinite alternate;}
+    .True{
+        position: absolute;
+        top: 20%;
+        right: 90%;
+        width: 50px;
+        animation: moving 2s infinite alternate;}
+        .chat{
+            position: absolute;
+            top: 10%;
+            right: 0%;
+            width: 70px;
+            animation: moving 2s infinite alternate;}

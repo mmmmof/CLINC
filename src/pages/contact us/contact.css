@@ -1,0 +1,30 @@
+.format{
+    width: 100%;
+    margin: 15px 0px;
+    border: 1px solid var(--btn-color);
+    border-radius: 8px;
+    box-shadow: 5px 13px var(--btn-color);
+}
+form select{
+    width: 100%;
+    margin: 15px 0px;
+    border: 1px solid var(--btn-color);
+    border-radius: 8px;
+    box-shadow: 5px 13px var(--btn-color);
+}
+.bin{
+    background: url(../../imges/back\ ground.jpg);
+    max-width: 100%;
+    
+    height: auto;
+}
+.bin .side{
+    background-color: var(--btn-color);
+    opacity: 0.9;
+    height: auto; 
+    width: 100%;
+}
+.bin .side h2{
+    color: white;
+    margin: 25px 0px;
+}
